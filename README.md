@@ -56,6 +56,10 @@ flutter pub get
 flutter run
 ```
 
+## Deploying to Vercel
+
+The repository includes a Flutter web entry point and `vercel-build.sh`, which installs the stable Flutter SDK and builds the site. In Vercel, set the project root to this repository's root and deploy; `vercel.json` publishes the generated `build/web` directory.
+
 ---
 
 ## Project Structure
